@@ -1,6 +1,6 @@
-# CI4_Project_25.230.0020
+# CI4_Project_0020
 
-Tugas Pemrograman Berbasis Web 2 oleh Irsyad Nurifan (25.230.0020), Program Studi Sistem Informasi. Folder proyek di PBW2 bernama `Tugas/tugasCI4`.
+Tugas Pemrograman Berbasis Web 2 oleh Irsyad Nurifan (25.230.0020), Program Studi Sistem Informasi. Folder proyek di PBW2 bernama `Tugas/CI4_Project_0020`.
 
 ## Jalankan di Laragon
 
@@ -8,7 +8,7 @@ Tugas Pemrograman Berbasis Web 2 oleh Irsyad Nurifan (25.230.0020), Program Stud
 2. Jalankan Apache di Laragon dengan `mod_rewrite` dan `AllowOverride All` aktif.
 3. Buka `http://pbw2.test/index.html`, lalu pilih **Tugas CI4**. Jika memakai localhost, buka `http://localhost/PBW2/index.html`.
 
-Dashboard tersedia di `Tugas/tugasCI4/public/`, dan Profil Mahasiswa di `Tugas/tugasCI4/public/profil`. Kedua halaman menggunakan data dari controller `Mahasiswa`. Sebagai alternatif, jalankan `php spark serve` dari folder proyek, lalu buka `http://localhost:8080/`.
+Dashboard tersedia di `Tugas/CI4_Project_0020/public/`, dan Profil Mahasiswa di `Tugas/CI4_Project_0020/public/profil`. Kedua halaman menggunakan data dari controller `Mahasiswa`. Sebagai alternatif, jalankan `php spark serve` dari folder proyek, lalu buka `http://localhost:8080/`.
 
 Pilih **Lihat detail** pada kartu Proyek PBW 2 untuk membuka rute dan susunan layout. Tombol **Salin NIM** tersedia di Profil Mahasiswa.
 
