@@ -501,3 +501,65 @@ body {
         display: none;
     }
 }
+
+.id-stage {
+    width: 100%;
+    padding: 0 22px 22px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #e0eef9, #f4f8fc);
+}
+
+.id-lanyard {
+    display: block;
+    width: min(88%, 238px);
+    margin: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    transform-origin: 50% 0;
+    touch-action: pan-y;
+    user-select: none;
+    cursor: grab;
+}
+
+.id-lanyard:active { cursor: grabbing; }
+.id-lanyard:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.id-lanyard::before {
+    display: block;
+    width: 42px;
+    height: 45px;
+    margin: auto;
+    background: var(--accent);
+    clip-path: polygon(0 0, 20% 0, 50% 73%, 80% 0, 100% 0, 60% 100%, 40% 100%);
+    content: "";
+}
+
+.id-badge {
+    display: grid;
+    gap: 5px;
+    padding: 10px 12px 14px;
+    border: 1px solid #cadbe9;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 5px 12px #15344d1c;
+    font-size: .8rem;
+}
+
+.id-badge::before {
+    width: 28px;
+    height: 5px;
+    margin: 0 auto 3px;
+    border-radius: 3px;
+    background: #d8e3eb;
+    content: "";
+}
+
+.id-campus { color: var(--accent); font-weight: 700; }
+.id-badge img { width: 100%; height: auto; border-radius: 5px; }
+.id-badge strong { margin-top: 4px; font-size: 1.1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+    .id-lanyard { transform: none !important; cursor: default; }
+}

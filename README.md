@@ -18,6 +18,11 @@ Pilih **Lihat detail** pada kartu Proyek PBW 2 untuk membuka rute dan susunan la
 - `app/Views/layout/` memuat lima view layout. `dashboard.php` dan `profil.php` mewarisi `layout/main.php`.
 - `public/assets/` menyimpan CSS, skrip, dan logo dari [AdminLTE 4.0.0](https://github.com/ColorlibHQ/AdminLTE/tree/v4.0.0), serta Bootstrap dan Bootstrap Icons. Lisensi masing-masing ada di `public/assets/vendor/`.
 
-Folder `screenshots/` berisi tampilan Dashboard dan Profil Mahasiswa pada desktop dan emulasi HP.
+## Bukti tampilan
+
+| Halaman | Desktop | HP (emulasi) |
+| --- | --- | --- |
+| Dashboard | [Lihat screenshot](screenshots/dashboard-desktop.png) | [Lihat screenshot](screenshots/dashboard-hp.png) |
+| Profil Mahasiswa | [Lihat screenshot](screenshots/profil-desktop.png) | [Lihat screenshot](screenshots/profil-hp.png) |
 
 Jalankan `php vendor/bin/phpunit --no-coverage` untuk menguji proyek.

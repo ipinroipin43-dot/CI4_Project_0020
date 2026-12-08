@@ -8,11 +8,17 @@
 <div class="row g-3">
     <div class="col-lg-4">
         <section class="card identity-card h-100" aria-labelledby="nama-profil">
-            <div class="identity-cover"></div>
-            <img class="avatar avatar-large" src="<?= esc($mahasiswa['foto'], 'attr') ?>"
-                alt="Foto profil <?= esc($mahasiswa['nama'], 'attr') ?>" width="96" height="96">
-            <h2 id="nama-profil"><?= esc($mahasiswa['nama']) ?></h2>
-            <p>Mahasiswa <?= esc($mahasiswa['prodi']) ?></p>
+            <div class="id-stage">
+                <button type="button" class="id-lanyard" aria-label="Ayunkan kartu ID mahasiswa">
+                    <span class="id-badge">
+                        <span class="id-campus">Institut Widya Pratama</span>
+                        <img src="assets/img/foto-kalung-id.jpeg" width="1280" height="853"
+                            alt="Foto bersama pada kartu mahasiswa" draggable="false">
+                        <strong id="nama-profil"><?= esc($mahasiswa['nama']) ?></strong>
+                        <span><?= esc($mahasiswa['prodi']) ?> · <?= esc($mahasiswa['nim']) ?></span>
+                    </span>
+                </button>
+            </div>
             <section class="profile-about" aria-labelledby="tentang-saya">
                 <h3 id="tentang-saya">Tentang Saya</h3>
                 <p><?= esc($mahasiswa['tentang']) ?></p>
